@@ -1,4 +1,7 @@
-![Jordan Boyce — software developer and Cyberlion founder. Useful AI. Thoughtful software.](assets/header.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-compact.svg">
+  <img src="assets/header.svg" alt="Jordan Boyce — software developer and Cyberlion founder. Useful AI. Thoughtful software." width="100%">
+</picture>
 
 I build AI tools, developer tools, and websites for people with a job to get done. I run [Cyberlion](https://cyberlion.dev), where I help businesses with custom software, websites, and automation.
 
@@ -11,7 +14,7 @@ I like software you can run yourself, answers you can check, and tools that stay
 ### [Clio](https://github.com/jordanboyce/clio)
 A self-hosted knowledge base for you and your AI agents. Add your documents, ask questions with cited answers, and inspect the original passages. Local hybrid search and reranking keep retrieval on your machine; MCP gives your agents access to the same sources.
 
-`Python` `FastAPI` `Vue` `MCP` `Docker` · [Take a look](https://jordanboyce.github.io/clio/) · [Source](https://github.com/jordanboyce/clio)
+`Python` `FastAPI` `Vue` `MCP` `Docker` · [Take a look](https://jordanboyce.github.io/clio/)
 
 <details>
 <summary>See Clio's cited answers and evidence viewer</summary>
