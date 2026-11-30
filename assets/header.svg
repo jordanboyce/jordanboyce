@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Jordan Boyce — software developer and Cyberlion founder</title>
+  <desc id="desc">Useful AI. Thoughtful software. A dark navy banner with mint accents and a small connected-node illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111c2c"/>
+      <stop offset="1" stop-color="#0b111c"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#25344a"/>
+    </pattern>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7ceac2"/>
+      <stop offset="1" stop-color="#77a8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect x="724" y="1" width="475" height="338" rx="18" fill="url(#grid)" opacity=".7"/>
+  <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#29364a"/>
+  <path d="M50 62h38" stroke="#7ceac2" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="50" y="104" fill="#a2b2c7" font-size="15" letter-spacing="2.8">SOFTWARE DEVELOPER / CYBERLION FOUNDER</text>
+    <text x="46" y="184" fill="#f1f5fb" font-size="67" font-weight="700" letter-spacing="-2.5">Jordan Boyce</text>
+    <text x="50" y="234" fill="#c9d5e5" font-size="25">Useful AI. Thoughtful software.</text>
+    <text x="50" y="292" fill="#7ceac2" font-size="16" letter-spacing=".6">jordanboyce <tspan fill="#667a95"> / </tspan> cyberlion.dev</text>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="2" opacity=".7">
+    <path d="M827 104h79l60 66h104M827 246h79l60-76M1029 73l-63 97 63 97"/>
+    <rect x="938" y="142" width="56" height="56" rx="15" fill="#15283a" stroke="#7ceac2"/>
+    <circle cx="827" cy="104" r="9" fill="#111c2c"/>
+    <circle cx="827" cy="246" r="9" fill="#111c2c"/>
+    <circle cx="1029" cy="73" r="6" fill="#111c2c"/>
+    <circle cx="1029" cy="267" r="6" fill="#111c2c"/>
+    <circle cx="1070" cy="170" r="9" fill="#111c2c"/>
+  </g>
+  <path d="m959 160-9 10 9 10m14-20 9 10-9 10" fill="none" stroke="#b2f5de" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
